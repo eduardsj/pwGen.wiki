@@ -1,0 +1,1 @@
+Simple OOP and MVC  password generator example. Installation just copy to your web server and open it in browser. Need PHP 5.4 or newer.
